@@ -8,3 +8,4 @@ Welcome to the shopmate wiki!
 6. API call with different options like useEffect and Axios.
 7. Perform Get, Post, Put, Delete operations.
 8. Use state
+9. https://www.freecodecamp.org/news/how-to-validate-forms-in-react/  (validation)
