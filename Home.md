@@ -7,4 +7,4 @@ Welcome to the shopmate wiki!
 5. Perform validation in components.
 6. API call with different options like useEffect and Axios.
 7. Perform Get, Post, Put, Delete operations.
-8. 
+8. Use state
